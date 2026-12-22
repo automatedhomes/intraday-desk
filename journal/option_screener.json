@@ -1375,6 +1375,282 @@
    "rank": 10,
    "logged": "2026-12-21 15:20",
    "real": null
+  },
+  {
+   "symbol": "ICICIBANK",
+   "index": false,
+   "kind": "long_put",
+   "setup": "Buy put",
+   "expiry": "2026-12-29",
+   "legs": [
+    {
+     "cp": "PE",
+     "K": 1620.0,
+     "side": 1,
+     "price": 11.85
+    }
+   ],
+   "lot": 700,
+   "spot": 1624.41,
+   "ev": 11543.0,
+   "pop": 42.4,
+   "max_loss": 8488.0,
+   "kelly": 0.269,
+   "iv": 16.6,
+   "hv": 32.8,
+   "date": "2026-12-21",
+   "rank": 1,
+   "logged": "2026-12-22 15:09",
+   "real": null
+  },
+  {
+   "symbol": "HINDUNILVR",
+   "index": false,
+   "kind": "long_call",
+   "setup": "Buy call",
+   "expiry": "2026-12-29",
+   "legs": [
+    {
+     "cp": "CE",
+     "K": 2180.0,
+     "side": 1,
+     "price": 16.1
+    }
+   ],
+   "lot": 300,
+   "spot": 2175.32,
+   "ev": 4329.0,
+   "pop": 39.2,
+   "max_loss": 4960.0,
+   "kelly": 0.203,
+   "iv": 17.1,
+   "hv": 26.4,
+   "date": "2026-12-21",
+   "rank": 2,
+   "logged": "2026-12-22 15:09",
+   "real": null
+  },
+  {
+   "symbol": "HCLTECH",
+   "index": false,
+   "kind": "long_call",
+   "setup": "Buy call",
+   "expiry": "2026-12-29",
+   "legs": [
+    {
+     "cp": "CE",
+     "K": 1460.0,
+     "side": 1,
+     "price": 18.1
+    }
+   ],
+   "lot": 400,
+   "spot": 1451.7,
+   "ev": 6146.0,
+   "pop": 37.7,
+   "max_loss": 7423.0,
+   "kelly": 0.186,
+   "iv": 27.1,
+   "hv": 45.0,
+   "date": "2026-12-21",
+   "rank": 3,
+   "logged": "2026-12-22 15:09",
+   "real": null
+  },
+  {
+   "symbol": "NTPC",
+   "index": false,
+   "kind": "long_call",
+   "setup": "Buy call",
+   "expiry": "2026-12-29",
+   "legs": [
+    {
+     "cp": "CE",
+     "K": 320.0,
+     "side": 1,
+     "price": 2.45
+    }
+   ],
+   "lot": 1600,
+   "spot": 319.03,
+   "ev": 2703.0,
+   "pop": 37.7,
+   "max_loss": 4037.0,
+   "kelly": 0.169,
+   "iv": 17.3,
+   "hv": 25.3,
+   "date": "2026-12-21",
+   "rank": 4,
+   "logged": "2026-12-22 15:09",
+   "real": null
+  },
+  {
+   "symbol": "AXISBANK",
+   "index": false,
+   "kind": "long_put",
+   "setup": "Buy put",
+   "expiry": "2026-12-29",
+   "legs": [
+    {
+     "cp": "PE",
+     "K": 1390.0,
+     "side": 1,
+     "price": 11.7
+    }
+   ],
+   "lot": 625,
+   "spot": 1392.53,
+   "ev": 4857.0,
+   "pop": 39.8,
+   "max_loss": 7495.0,
+   "kelly": 0.184,
+   "iv": 19.1,
+   "hv": 26.1,
+   "date": "2026-12-21",
+   "rank": 5,
+   "logged": "2026-12-22 15:09",
+   "real": null
+  },
+  {
+   "symbol": "TCS",
+   "index": false,
+   "kind": "long_call",
+   "setup": "Buy call",
+   "expiry": "2026-12-29",
+   "legs": [
+    {
+     "cp": "CE",
+     "K": 2520.0,
+     "side": 1,
+     "price": 32.6
+    }
+   ],
+   "lot": 225,
+   "spot": 2513.65,
+   "ev": 4356.0,
+   "pop": 37.8,
+   "max_loss": 7509.0,
+   "kelly": 0.158,
+   "iv": 24.1,
+   "hv": 38.4,
+   "date": "2026-12-21",
+   "rank": 6,
+   "logged": "2026-12-22 15:09",
+   "real": null
+  },
+  {
+   "symbol": "ETERNAL",
+   "index": false,
+   "kind": "long_put",
+   "setup": "Buy put",
+   "expiry": "2026-12-29",
+   "legs": [
+    {
+     "cp": "PE",
+     "K": 400.0,
+     "side": 1,
+     "price": 4.7
+    }
+   ],
+   "lot": 2425,
+   "spot": 401.41,
+   "ev": 6301.0,
+   "pop": 39.0,
+   "max_loss": 11654.0,
+   "kelly": 0.162,
+   "iv": 26.0,
+   "hv": 34.9,
+   "date": "2026-12-21",
+   "rank": 7,
+   "logged": "2026-12-22 15:09",
+   "real": null
+  },
+  {
+   "symbol": "TATASTEEL",
+   "index": false,
+   "kind": "long_call",
+   "setup": "Buy call",
+   "expiry": "2026-12-29",
+   "legs": [
+    {
+     "cp": "CE",
+     "K": 160.0,
+     "side": 1,
+     "price": 2.37
+    }
+   ],
+   "lot": 2750,
+   "spot": 160.9,
+   "ev": 3473.0,
+   "pop": 41.4,
+   "max_loss": 6674.0,
+   "kelly": 0.178,
+   "iv": 22.3,
+   "hv": 34.9,
+   "date": "2026-12-21",
+   "rank": 8,
+   "logged": "2026-12-22 15:09",
+   "real": null
+  },
+  {
+   "symbol": "HDFCBANK",
+   "index": false,
+   "kind": "bear_put",
+   "setup": "Bear put spread",
+   "expiry": "2026-12-29",
+   "legs": [
+    {
+     "cp": "PE",
+     "K": 870.0,
+     "side": 1,
+     "price": 8.55
+    },
+    {
+     "cp": "PE",
+     "K": 840.0,
+     "side": -1,
+     "price": 2.25
+    }
+   ],
+   "lot": 750,
+   "spot": 868.47,
+   "ev": 2325.0,
+   "pop": 43.6,
+   "max_loss": 4960.0,
+   "kelly": 0.197,
+   "iv": 19.4,
+   "hv": 22.8,
+   "date": "2026-12-21",
+   "rank": 9,
+   "logged": "2026-12-22 15:09",
+   "real": null
+  },
+  {
+   "symbol": "SUNPHARMA",
+   "index": false,
+   "kind": "long_call",
+   "setup": "Buy call",
+   "expiry": "2026-12-29",
+   "legs": [
+    {
+     "cp": "CE",
+     "K": 2160.0,
+     "side": 1,
+     "price": 23.75
+    }
+   ],
+   "lot": 350,
+   "spot": 2159.95,
+   "ev": 3922.0,
+   "pop": 38.5,
+   "max_loss": 8521.0,
+   "kelly": 0.145,
+   "iv": 21.0,
+   "hv": 28.5,
+   "date": "2026-12-21",
+   "rank": 10,
+   "logged": "2026-12-22 15:09",
+   "real": null
   }
  ],
  "days": [
@@ -1382,6 +1658,7 @@
   "2026-11-12",
   "2026-12-16",
   "2026-12-17",
-  "2026-12-18"
+  "2026-12-18",
+  "2026-12-21"
  ]
 }
