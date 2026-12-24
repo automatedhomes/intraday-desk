@@ -1922,6 +1922,276 @@
    "rank": 10,
    "logged": "2026-12-23 14:46",
    "real": null
+  },
+  {
+   "symbol": "NTPC",
+   "index": false,
+   "kind": "long_call",
+   "setup": "Buy call",
+   "expiry": "2026-12-29",
+   "legs": [
+    {
+     "cp": "CE",
+     "K": 320.0,
+     "side": 1,
+     "price": 1.15
+    }
+   ],
+   "lot": 1600,
+   "spot": 319.38,
+   "ev": 3859.0,
+   "pop": 42.1,
+   "max_loss": 1914.0,
+   "kelly": 0.297,
+   "iv": 15.9,
+   "hv": 24.4,
+   "date": "2026-12-23",
+   "rank": 1,
+   "logged": "2026-12-24 15:03",
+   "real": null
+  },
+  {
+   "symbol": "ICICIBANK",
+   "index": false,
+   "kind": "long_put",
+   "setup": "Buy put",
+   "expiry": "2026-12-29",
+   "legs": [
+    {
+     "cp": "PE",
+     "K": 1630.0,
+     "side": 1,
+     "price": 8.55
+    }
+   ],
+   "lot": 700,
+   "spot": 1632.11,
+   "ev": 9142.0,
+   "pop": 43.2,
+   "max_loss": 6131.0,
+   "kelly": 0.283,
+   "iv": 13.5,
+   "hv": 28.0,
+   "date": "2026-12-23",
+   "rank": 2,
+   "logged": "2026-12-24 15:03",
+   "real": null
+  },
+  {
+   "symbol": "BANKBARODA",
+   "index": false,
+   "kind": "long_call",
+   "setup": "Buy call",
+   "expiry": "2026-12-29",
+   "legs": [
+    {
+     "cp": "CE",
+     "K": 295.0,
+     "side": 1,
+     "price": 2.05
+    }
+   ],
+   "lot": 2925,
+   "spot": 294.68,
+   "ev": 8926.0,
+   "pop": 41.9,
+   "max_loss": 6152.0,
+   "kelly": 0.268,
+   "iv": 22.4,
+   "hv": 36.0,
+   "date": "2026-12-23",
+   "rank": 3,
+   "logged": "2026-12-24 15:03",
+   "real": null
+  },
+  {
+   "symbol": "HCLTECH",
+   "index": false,
+   "kind": "long_call",
+   "setup": "Buy call",
+   "expiry": "2026-12-29",
+   "legs": [
+    {
+     "cp": "CE",
+     "K": 1420.0,
+     "side": 1,
+     "price": 14.85
+    }
+   ],
+   "lot": 400,
+   "spot": 1424.98,
+   "ev": 7796.0,
+   "pop": 43.8,
+   "max_loss": 6085.0,
+   "kelly": 0.276,
+   "iv": 21.2,
+   "hv": 45.3,
+   "date": "2026-12-23",
+   "rank": 4,
+   "logged": "2026-12-24 15:03",
+   "real": null
+  },
+  {
+   "symbol": "ULTRACEMCO",
+   "index": false,
+   "kind": "long_call",
+   "setup": "Buy call",
+   "expiry": "2026-12-29",
+   "legs": [
+    {
+     "cp": "CE",
+     "K": 11900.0,
+     "side": 1,
+     "price": 64.9
+    }
+   ],
+   "lot": 50,
+   "spot": 11929.03,
+   "ev": 3618.0,
+   "pop": 44.6,
+   "max_loss": 3335.0,
+   "kelly": 0.27,
+   "iv": 12.8,
+   "hv": 20.9,
+   "date": "2026-12-23",
+   "rank": 5,
+   "logged": "2026-12-24 15:03",
+   "real": null
+  },
+  {
+   "symbol": "SUNPHARMA",
+   "index": false,
+   "kind": "long_call",
+   "setup": "Buy call",
+   "expiry": "2026-12-29",
+   "legs": [
+    {
+     "cp": "CE",
+     "K": 2160.0,
+     "side": 1,
+     "price": 13.1
+    }
+   ],
+   "lot": 350,
+   "spot": 2154.48,
+   "ev": 4682.0,
+   "pop": 39.2,
+   "max_loss": 4719.0,
+   "kelly": 0.214,
+   "iv": 14.5,
+   "hv": 27.3,
+   "date": "2026-12-23",
+   "rank": 6,
+   "logged": "2026-12-24 15:03",
+   "real": null
+  },
+  {
+   "symbol": "TCS",
+   "index": false,
+   "kind": "long_call",
+   "setup": "Buy call",
+   "expiry": "2026-12-29",
+   "legs": [
+    {
+     "cp": "CE",
+     "K": 2500.0,
+     "side": 1,
+     "price": 22.8
+    }
+   ],
+   "lot": 250,
+   "spot": 2499.98,
+   "ev": 5341.0,
+   "pop": 40.8,
+   "max_loss": 5840.0,
+   "kelly": 0.221,
+   "iv": 18.4,
+   "hv": 35.8,
+   "date": "2026-12-23",
+   "rank": 7,
+   "logged": "2026-12-24 15:03",
+   "real": null
+  },
+  {
+   "symbol": "POWERGRID",
+   "index": false,
+   "kind": "long_call",
+   "setup": "Buy call",
+   "expiry": "2026-12-29",
+   "legs": [
+    {
+     "cp": "CE",
+     "K": 267.5,
+     "side": 1,
+     "price": 1.95
+    }
+   ],
+   "lot": 1900,
+   "spot": 268.18,
+   "ev": 3176.0,
+   "pop": 42.9,
+   "max_loss": 3813.0,
+   "kelly": 0.233,
+   "iv": 17.1,
+   "hv": 24.9,
+   "date": "2026-12-23",
+   "rank": 8,
+   "logged": "2026-12-24 15:03",
+   "real": null
+  },
+  {
+   "symbol": "INFY",
+   "index": false,
+   "kind": "long_call",
+   "setup": "Buy call",
+   "expiry": "2026-12-29",
+   "legs": [
+    {
+     "cp": "CE",
+     "K": 1100.0,
+     "side": 1,
+     "price": 12.65
+    }
+   ],
+   "lot": 400,
+   "spot": 1105.95,
+   "ev": 4009.0,
+   "pop": 43.4,
+   "max_loss": 5187.0,
+   "kelly": 0.229,
+   "iv": 20.1,
+   "hv": 36.2,
+   "date": "2026-12-23",
+   "rank": 9,
+   "logged": "2026-12-24 15:03",
+   "real": null
+  },
+  {
+   "symbol": "SBIN",
+   "index": false,
+   "kind": "long_call",
+   "setup": "Buy call",
+   "expiry": "2026-12-29",
+   "legs": [
+    {
+     "cp": "CE",
+     "K": 1090.0,
+     "side": 1,
+     "price": 8.55
+    }
+   ],
+   "lot": 750,
+   "spot": 1091.76,
+   "ev": 4927.0,
+   "pop": 41.7,
+   "max_loss": 6567.0,
+   "kelly": 0.211,
+   "iv": 17.2,
+   "hv": 26.5,
+   "date": "2026-12-23",
+   "rank": 10,
+   "logged": "2026-12-24 15:03",
+   "real": null
   }
  ],
  "days": [
@@ -1931,6 +2201,7 @@
   "2026-12-17",
   "2026-12-18",
   "2026-12-21",
-  "2026-12-22"
+  "2026-12-22",
+  "2026-12-23"
  ]
 }
